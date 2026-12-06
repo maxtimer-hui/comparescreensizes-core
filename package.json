@@ -1,0 +1,12 @@
+{
+  "name": "comparescreensizes-core",
+  "version": "1.0.0",
+  "description": "Zero-dependency physical screen geometry, curved-monitor chord/sagitta desk fit, SMPTE/THX TV viewing distance, PPI/Retina scaling, and aspect-ratio crop math powering CompareScreenSizes.",
+  "type": "module",
+  "main": "src/display.mjs",
+  "homepage": "https://comparescreensizes.com",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/display.test.mjs"
+  }
+}
